@@ -115,5 +115,10 @@ subtitle: "Methods in Computational Neuroscience"
 - Lecture Code: [Gamma Lab](Gamma_Lab.html)
 - [**Gamma Challenges**](Slides/Gamma_Challenges.pdf)
 
+# Theta neuron
+- Read: [Wikipedia](https://en.wikipedia.org/wiki/Theta_model) (for much more detail)
+- **Lecture** [Slides](Slides/Theta_Neuron_Lecture.pdf)
+- Lecture Code: [Theta Neuron Lab](Theta_Neuron_Lab.html)
+
 <!--
 -->
