@@ -107,5 +107,13 @@ subtitle: "Methods in Computational Neuroscience"
 - **Lecture** [Slides](Slides/Aperiodic_Exponent_Lecture.pdf)
 - Lecture Code: [Aperiodic Exponent Lab](Aperiodic_Exponent_Lab.html)
 
+# Gamma rhythms
+- Read: [Chapter 30 (PING) @ Borgers, An Introduction to Modeling Neuronal Dynamics, 2017](/Readings/Borgers_PING_2017.pdf)
+- Read: [Chapter 31 (ING) @ Borgers, An Introduction to Modeling Neuronal Dynamics, 2017](/Readings/Borgers_ING_2017.pdf)
+- Extra Read: [Whittington et al, *Inhibition-based rhythms*, Int J Psychophys, 2000](/Readings/Whittington_2000.pdf)
+- **Lecture** [Slides](Slides/Gamma_Lecture.pdf)
+- Lecture Code: [Gamma Lab](Gamma_Lab.html)
+- [**Gamma Challenges**](Slides/Gamma_Challenges.pdf)
+
 <!--
 -->
